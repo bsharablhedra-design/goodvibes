@@ -1,0 +1,6 @@
+{
+  "name": "Good Vibes Cafe",
+  "description": "A luxury, bilingual, interactive digital menu with cinematic transitions and fluid design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
